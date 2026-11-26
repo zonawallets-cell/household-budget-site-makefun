@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HomeLedger — a household budget planner for the Alvarez family: dashboard, budget planner, expenses, savings goals, bills and a money guide. Runs entirely in the browser.">
+<title id="page-title">Dashboard — HomeLedger</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4d3b'/%3E%3Cpath d='M8 17 16 9l8 8v7a2 2 0 0 1-2 2h-4v-6h-4v6H10a2 2 0 0 1-2-2z' fill='%23e8a13a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">⌂</span> HomeLedger</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/planner" data-route="planner">Budget Planner</a>
+      <a href="#/expenses" data-route="expenses">Expenses</a>
+      <a href="#/goals" data-route="goals">Savings Goals</a>
+      <a href="#/bills" data-route="bills">Bills &amp; Calendar</a>
+      <a href="#/guide" data-route="guide">Money Guide</a>
+    </nav>
+    <div class="month-picker">
+      <label for="month-picker">Month</label>
+      <select id="month-picker">
+        <option value="2026-09">September 2026</option>
+        <option value="2026-10">October 2026</option>
+        <option value="2026-11" selected>November 2026</option>
+        <option value="2026-12">December 2026</option>
+      </select>
+    </div>
+  </div>
+</header>
+<main id="app" class="page"></main>
+<noscript><p class="noscript">HomeLedger needs JavaScript to render its pages — please enable it and reload.</p></noscript>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav aria-label="Footer navigation">
+      <a href="#/">Dashboard</a> · <a href="#/planner">Budget Planner</a> · <a href="#/expenses">Expenses</a> ·
+      <a href="#/goals">Savings Goals</a> · <a href="#/bills">Bills &amp; Calendar</a> · <a href="#/guide">Money Guide</a>
+    </nav>
+    <p>HomeLedger — a household budget planner. Your figures stay in your browser (localStorage); nothing leaves this device.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
